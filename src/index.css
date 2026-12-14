@@ -1,0 +1,100 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+html.dark {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-cream text-forest font-body antialiased dark:bg-forest-dark dark:text-cream;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: #1b3426;
+  color: #faf6ee;
+}
+html.dark ::selection {
+  background: #b55835;
+  color: #faf6ee;
+}
+
+@layer utilities {
+  .reveal {
+    opacity: 0;
+    transform: translateY(22px) scale(0.98);
+    transition:
+      opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1),
+      transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+    will-change: opacity, transform;
+  }
+  .reveal-visible {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  .text-balance {
+    text-wrap: balance;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+@keyframes leaf-sway {
+  0%,
+  100% {
+    transform: rotate(-2deg);
+  }
+  50% {
+    transform: rotate(2.5deg);
+  }
+}
+
+.animate-leaf-sway {
+  animation: leaf-sway 5s ease-in-out infinite;
+  transform-origin: center bottom;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .animate-leaf-sway {
+    animation: none;
+  }
+}
+
+/* Subtle natural paper grain */
+.paper-grain {
+  background-image: radial-gradient(rgba(27, 52, 38, 0.045) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+html.dark .paper-grain {
+  background-image: radial-gradient(rgba(250, 246, 238, 0.04) 1px, transparent 0);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #faf6ee;
+}
+html.dark ::-webkit-scrollbar-track {
+  background: #112218;
+}
+::-webkit-scrollbar-thumb {
+  background: #5e7142;
+  border-radius: 4px;
+}
