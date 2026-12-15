@@ -7,45 +7,54 @@ export function Hero() {
   return (
     <section
       id="home"
-      className="paper-grain bg-cream pb-14 pt-24 dark:bg-forest-dark sm:pb-20 sm:pt-28"
+      className="relative flex min-h-[56vh] items-center overflow-hidden pb-8 pt-24 sm:min-h-[85vh] sm:items-end sm:pb-16 sm:pt-32"
     >
-      <div className="mx-auto grid max-w-7xl items-center gap-8 px-4 sm:px-6 lg:grid-cols-12 lg:gap-12 lg:px-8">
-        {/* Left: Editorial Copy */}
-        <div className="lg:col-span-6">
-          <p className="animate-fade-up font-display text-sm font-semibold tracking-wide text-terra dark:text-terra-light sm:text-base">
+      <div className="absolute inset-0">
+        <img
+          src="/images/hotelhero.jpeg"
+          alt={lang === 'mr' ? 'हॉटेल जिव्हाळा — काशीळ पाली रोड, शिरगाव फाटा' : 'Hotel Jivhala — Kashil Pali Road, Shirgaon Phata'}
+          className="h-full w-full object-cover object-center"
+        />
+        {/* Keep top & center bright so the real hotel & banner stay clearly visible */}
+        <div className="absolute inset-0 bg-gradient-to-t from-forest-dark/95 via-forest-dark/45 to-transparent" />
+      </div>
+
+      <div className="relative mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="max-w-2xl">
+          <p className="animate-fade-up font-display text-sm font-semibold tracking-wide text-brass-light sm:text-base">
             {bi(site.tagline, lang)}
           </p>
 
           <h1
-            className="animate-fade-up mt-2 font-display text-3xl font-bold leading-[1.18] text-forest text-balance dark:text-cream sm:mt-3 sm:text-5xl"
+            className="animate-fade-up mt-2 font-display text-3xl font-bold leading-[1.18] text-cream text-balance sm:mt-3 sm:text-5xl"
             style={{ animationDelay: '80ms' }}
           >
             {lang === 'mr' ? (
               <>
-                स्वाद आपुलकीचा,
+                हॉटेल जिव्हाळा —
                 <br />
-                जिव्हाळा मनाचा!
+                स्वाद आपुलकीचा, जिव्हाळा मनाचा!
               </>
             ) : (
               <>
-                Taste of affection,
+                Hotel Jivhala —
                 <br />
-                warmth of the heart!
+                Taste of affection, warmth of the heart!
               </>
             )}
           </h1>
 
           <p
-            className="animate-fade-up mt-4 max-w-lg text-sm leading-relaxed text-forest/80 dark:text-cream/80 sm:text-base"
+            className="animate-fade-up mt-3 max-w-xl text-sm leading-relaxed text-cream/90 sm:mt-4 sm:text-base"
             style={{ animationDelay: '160ms' }}
           >
             {lang === 'mr'
-              ? 'व्हेज थाळी, चिकन थाळी, मटण थाळी, फिश थाळी आणि खास गावरान कोंबडा तयार करून मिळेल. प्रत्येक थाळीत ताजी भाकरी आणि चपाती दोन्ही!'
-              : 'Veg Thali, Chicken Thali, Mutton Thali, Fish Thali & fresh Gavran Kombda prepared to order — with both Bhakri and Chapati served in every thali.'}
+              ? 'मटण थाळी, चिकन थाळी, फिश थाळी, स्पेशल व्हेज थाळी, चिकन/मटण बिर्याणी आणि खास गावरान कोंबडा बनवून मिळेल.'
+              : 'Mutton Thali, Chicken Thali, Fish Thali, Special Veg Thali, Chicken & Mutton Biryani, and Gavran Kombda prepared to order.'}
           </p>
 
           <div
-            className="animate-fade-up mt-6 flex flex-wrap items-center gap-3 sm:mt-8"
+            className="animate-fade-up mt-6 flex flex-wrap items-center gap-3 sm:mt-7"
             style={{ animationDelay: '240ms' }}
           >
             <a
@@ -59,47 +68,11 @@ export function Hero() {
               href={mapDirectionsUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 rounded-full border border-forest/20 bg-cream-dark/70 px-5 py-3 text-sm font-medium text-forest transition-colors hover:border-terra hover:text-terra dark:border-cream/25 dark:bg-forest dark:text-cream sm:py-3.5 sm:text-base"
+              className="inline-flex items-center justify-center gap-2 rounded-full border border-cream/35 bg-forest-dark/50 px-5 py-3 text-sm font-medium text-cream backdrop-blur-sm transition-colors hover:bg-cream/15 sm:py-3.5 sm:text-base"
             >
-              <MapPin className="h-4 w-4 text-terra dark:text-brass-light" />
+              <MapPin className="h-4 w-4 text-brass-light" />
               {lang === 'mr' ? 'रस्ता पहा' : 'Directions'}
             </a>
-          </div>
-
-          <p className="mt-5 text-xs font-medium text-olive dark:text-cream/65 sm:text-sm">
-            {lang === 'mr'
-              ? 'पत्ता: काशीळ पाली रोड, शिरगाव फाटा · मो. 9850104188 / 9145104188'
-              : 'Kashil Pali Road, Shirgaon Phata · Call: 9850104188 / 9145104188'}
-          </p>
-        </div>
-
-        {/* Right: Cohesive Real Food Photography */}
-        <div className="lg:col-span-6">
-          <div className="grid grid-cols-12 items-stretch gap-3 sm:gap-4">
-            <div className="col-span-7 overflow-hidden rounded-3xl border border-forest/10 shadow-lg dark:border-cream/10">
-              <img
-                src="/images/mutton-thali.jpg"
-                alt={lang === 'mr' ? 'हॉटेल जिव्हाळा मटण थाळी' : 'Hotel Jivhala Mutton Thali'}
-                className="h-full max-h-[420px] w-full object-cover"
-              />
-            </div>
-            <div className="col-span-5 flex flex-col gap-3 sm:gap-4">
-              <div className="flex-1 overflow-hidden rounded-3xl border border-forest/10 shadow-md dark:border-cream/10">
-                <img
-                  src="/images/fish-fry.jpg"
-                  alt={lang === 'mr' ? 'कुरकुरीत फिश फ्राय' : 'Crispy Fish Fry'}
-                  className="h-full max-h-[260px] w-full object-cover"
-                />
-              </div>
-              <div className="rounded-2xl bg-forest p-4 text-cream dark:bg-forest-light">
-                <p className="font-display text-sm font-bold sm:text-base">
-                  {lang === 'mr' ? 'गावरान कोंबडा' : 'Gavran Kombda'}
-                </p>
-                <p className="mt-0.5 text-[11px] text-cream/80 sm:text-xs">
-                  {lang === 'mr' ? 'खास ऑर्डरप्रमाणे तयार करून मिळेल' : 'Prepared fresh to order'}
-                </p>
-              </div>
-            </div>
           </div>
         </div>
       </div>

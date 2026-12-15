@@ -86,8 +86,8 @@ function ContactPage() {
         label="Contact"
         titleMr="संपर्क आणि पत्ता"
         titleEn="Contact & Directions"
-        subtitleMr="काशीळ पाली रोड, शिरगाव फाटा — आपलं मनःपूर्वक स्वागत आहे."
-        subtitleEn="Kashil Pali Road, Shirgaon Phata — we look forward to serving you."
+        subtitleMr="शिरगाव फाटा, काशीळ पाली रोड, तालुका कराड, जिल्हा सातारा – ४१५१०९"
+        subtitleEn="Shirgaon Fata, Kashil Pali Road, Taluka Karad, District Satara – 415109"
       />
       <Contact />
     </>

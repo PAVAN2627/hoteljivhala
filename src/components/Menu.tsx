@@ -43,8 +43,8 @@ function MenuCard({ item, categoryLabel }: { item: MenuItem; categoryLabel: stri
 }
 
 const featuredItems = menuCategories
-  .slice(0, 3)
-  .flatMap((cat) => cat.items.slice(0, 2).map((item) => ({ cat, item })));
+  .filter((cat) => cat.id !== 'special')
+  .flatMap((cat) => cat.items.map((item) => ({ cat, item })));
 
 export function MenuPreview() {
   const { lang } = useApp();

@@ -38,8 +38,8 @@ export function About() {
           <div className="grid grid-cols-12 gap-3 sm:gap-4">
             <div className="col-span-8 overflow-hidden rounded-2xl">
               <img
-                src="/images/about-kitchen.jpg"
-                alt={lang === 'mr' ? 'चुलीवरची ताजी भाकरी' : 'Fresh jowar bhakri roasting on outdoor wood-fired chulha'}
+                src="/images/bhakriand chul.jpeg"
+                alt={lang === 'mr' ? 'चुलीवरची ताजी भाकरी' : 'Fresh jowar bhakri roasting on wood-fired chulha'}
                 className="aspect-[4/5] w-full object-cover"
                 loading="lazy"
               />
@@ -47,8 +47,8 @@ export function About() {
             <div className="col-span-4 flex flex-col gap-3 sm:gap-4">
               <div className="flex-1 overflow-hidden rounded-2xl">
                 <img
-                  src="/images/chul-cooking.jpg"
-                  alt={lang === 'mr' ? 'चुलीवरचं जेवण' : 'Homestyle curry simmering on outdoor wood-fired chulha'}
+                  src="/images/chulformakingrassa.jpeg"
+                  alt={lang === 'mr' ? 'चुलीवरचा गावरान रस्सा' : 'Homestyle rassa simmering on wood-fired chulha'}
                   className="h-full w-full object-cover"
                   loading="lazy"
                 />
