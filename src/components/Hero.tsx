@@ -49,8 +49,8 @@ export function Hero() {
             style={{ animationDelay: '160ms' }}
           >
             {lang === 'mr'
-              ? 'मटण थाळी, चिकन थाळी, फिश थाळी, स्पेशल व्हेज थाळी, चिकन/मटण बिर्याणी आणि खास गावरान कोंबडा बनवून मिळेल.'
-              : 'Mutton Thali, Chicken Thali, Fish Thali, Special Veg Thali, Chicken & Mutton Biryani, and Gavran Kombda prepared to order.'}
+              ? 'मटण थाळी, चिकन थाळी, फिश थाळी, व्हेज थाळी, बिर्याणी आणि खास गावरान कोंबडा बनवून मिळेल.'
+              : 'Mutton Thali, Chicken Thali, Fish Thali, Veg Thali, Biryani, and Gavran Kombda prepared to order.'}
           </p>
 
           <div

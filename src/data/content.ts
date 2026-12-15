@@ -78,8 +78,8 @@ export const specialties: Specialty[] = [
   {
     name: { mr: 'मटण थाळी', en: 'Mutton Thali' },
     description: {
-      mr: 'गावरान मसाल्यांचा मटण रस्सा, सुक्का मटण, भाकरी व चपाती दोन्ही, भात आणि कोशिंबीर.',
-      en: 'Gavran-spiced mutton rassa, sukka mutton, both bhakri & chapati, rice and koshimbir.',
+      mr: 'गावरान मटण रस्सा, आळणी रस्सा, सुक्का मटण, भाकरी व चपाती दोन्ही, भात आणि कोशिंबीर.',
+      en: 'Gavran mutton rassa, aalni rassa, sukka mutton, both bhakri & chapati, rice and koshimbir.',
     },
     image: '/images/mutton-thali.jpg',
     tag: { mr: 'सर्वाधिक लोकप्रिय', en: 'Most Popular' },
@@ -87,17 +87,17 @@ export const specialties: Specialty[] = [
   {
     name: { mr: 'चिकन थाळी', en: 'Chicken Thali' },
     description: {
-      mr: 'कोथिंबीर-कांद्याच्या वाटणातला चिकन रस्सा, भाकरी व चपाती दोन्ही, भात आणि कोशिंबीर.',
-      en: 'Homestyle chicken rassa, both bhakri & chapati, steamed rice and koshimbir.',
+      mr: 'कोथिंबीर-कांद्याच्या वाटणातला चिकन रस्सा, आळणी रस्सा, भाकरी व चपाती दोन्ही, भात आणि कोशिंबीर.',
+      en: 'Homestyle chicken rassa, aalni rassa, both bhakri & chapati, steamed rice and koshimbir.',
     },
     image: '/images/chicken-thali.jpg',
     tag: { mr: 'खास', en: 'Special' },
   },
   {
-    name: { mr: 'स्पेशल व्हेज थाळी', en: 'Special Veg Thali' },
+    name: { mr: 'व्हेज थाळी', en: 'Veg Thali' },
     description: {
-      mr: 'वरण-भात, दोन भाज्या, भाकरी व चपाती दोन्ही, लोणचं, पापड आणि गोड पदार्थ.',
-      en: 'Varan-bhat, two veg curries, both bhakri & chapati, pickle, papad and sweet.',
+      mr: 'वरण-भात, भाजी, चपाती/भाकरी, लोणचं, पापड आणि गोड पदार्थ.',
+      en: 'Varan-bhat, veg curry, chapati/bhakri, pickle, papad and sweet.',
     },
     image: '/images/veg-thali.jpg',
     tag: { mr: 'घरगुती', en: 'Homestyle' },
@@ -116,7 +116,7 @@ export const specialties: Specialty[] = [
       mr: 'खास ऑर्डरप्रमाणे ताजा गावरान कोंबडा घरगुती मसाल्यात तयार करून मिळेल.',
       en: 'Fresh country chicken (Gavran Kombda) cooked to order in traditional spices.',
     },
-    image: '/images/chulformakingrassa.jpeg',
+    image: '/images/gavran-kombda.jpg',
     tag: { mr: 'ऑर्डरप्रमाणे', en: 'Made to Order' },
   },
 ];
@@ -145,8 +145,8 @@ export const menuCategories: MenuCategory[] = [
       {
         name: { mr: 'मटण थाळी', en: 'Mutton Thali' },
         description: {
-          mr: 'गावरान मटण रस्सा, मटण सुक्का, चुलीवरची भाकरी आणि चपाती दोन्ही, भात व कोशिंबीर.',
-          en: 'Gavran mutton rassa, mutton sukka, both chulha bhakri & chapati, rice and koshimbir.',
+          mr: 'गावरान मटण रस्सा, आळणी रस्सा, मटण सुक्का, चुलीवरची भाकरी आणि चपाती दोन्ही, भात व कोशिंबीर.',
+          en: 'Gavran mutton rassa, aalni rassa, mutton sukka, both chulha bhakri & chapati, rice and koshimbir.',
         },
         image: '/images/mutton-thali.jpg',
         tag: { mr: 'सर्वाधिक लोकप्रिय', en: 'Most Popular' },
@@ -154,8 +154,8 @@ export const menuCategories: MenuCategory[] = [
       {
         name: { mr: 'चिकन थाळी', en: 'Chicken Thali' },
         description: {
-          mr: 'चिकन रस्सा, चिकन सुक्का, चुलीवरची भाकरी आणि चपाती दोन्ही, भात व कोशिंबीर.',
-          en: 'Chicken rassa, chicken sukka, both chulha bhakri & chapati, rice and koshimbir.',
+          mr: 'चिकन रस्सा, आळणी रस्सा, चिकन सुक्का, चुलीवरची भाकरी आणि चपाती दोन्ही, भात व कोशिंबीर.',
+          en: 'Chicken rassa, aalni rassa, chicken sukka, both chulha bhakri & chapati, rice and koshimbir.',
         },
         image: '/images/chicken-thali.jpg',
         tag: { mr: 'लोकप्रिय', en: 'Popular' },
@@ -169,21 +169,13 @@ export const menuCategories: MenuCategory[] = [
         image: '/images/fish-fry.jpg',
       },
       {
-        name: { mr: 'स्पेशल व्हेज थाळी', en: 'Special Veg Thali' },
-        description: {
-          mr: 'दोन घरगुती भाज्या, वरण-भात, भाकरी आणि चपाती दोन्ही, लोणचं, पापड व गोड.',
-          en: 'Two homestyle veg curries, varan-bhat, both bhakri & chapati, pickle, papad and sweet.',
-        },
-        image: '/images/veg-thali.jpg',
-        tag: { mr: 'खास', en: 'Special' },
-      },
-      {
         name: { mr: 'व्हेज थाळी', en: 'Veg Thali' },
         description: {
           mr: 'वरण-भात, भाजी, चपाती/भाकरी, लोणचं, पापड आणि गोड पदार्थ.',
           en: 'Varan-bhat, veg curry, chapati/bhakri, pickle, papad and sweet.',
         },
         image: '/images/veg-thali.jpg',
+        tag: { mr: 'घरगुती', en: 'Homestyle' },
       },
     ],
   },
@@ -212,7 +204,7 @@ export const menuCategories: MenuCategory[] = [
           mr: 'चुलीवर ताज्या गावरान मसाल्यात गावरान कोंबडा खास ऑर्डरप्रमाणे बनवून मिळेल.',
           en: 'Fresh country chicken (Gavran Kombda) cooked to order over wood-fired chulha.',
         },
-        image: '/images/chulformakingrassa.jpeg',
+        image: '/images/gavran-kombda.jpg',
         tag: { mr: 'खास आकर्षण', en: 'House Special' },
       },
     ],
