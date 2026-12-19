@@ -263,7 +263,7 @@ export const menuCategories: MenuCategory[] = [
           mr: 'कांदा-मसाल्यात परतलेलं खमंग चिकन फ्राय प्लेट.',
           en: 'Spicy homestyle roasted chicken fry plate.',
         },
-        price: '₹100',
+        price: '₹125',
         image: '/images/chicken-fry.jpg',
       },
       {
@@ -272,7 +272,7 @@ export const menuCategories: MenuCategory[] = [
           mr: 'गावरान मसाल्यात परतलेलं झणझणीत मटण फ्राय प्लेट.',
           en: 'Rich gavran-spiced mutton fry plate.',
         },
-        price: '₹200',
+        price: '₹250',
         image: '/images/mutton-fry.jpg',
       },
     ],
