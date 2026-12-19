@@ -22,7 +22,7 @@ export function Hero() {
       <div className="relative mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl">
           <p className="animate-fade-up font-display text-sm font-semibold tracking-wide text-brass-light sm:text-base">
-            {bi(site.tagline, lang)}
+            {bi(site.tagline, lang)} · {lang === 'mr' ? 'फॅमिली रेस्टॉरंट' : 'Family Restaurant'}
           </p>
 
           <h1

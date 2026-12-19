@@ -32,8 +32,8 @@ export function Footer() {
             <p className="mt-1 text-xs font-medium text-cream/80">{bi(site.proprietor, lang)}</p>
             <p className="mt-2 text-sm leading-relaxed text-cream/65">
               {lang === 'mr'
-                ? 'निसर्गाच्या सान्निध्यात ताजं, रुचकर आणि घरगुती पद्धतीचं अस्सल महाराष्ट्रीयन जेवण.'
-                : 'Authentic Maharashtrian food – fresh, homestyle, and served amidst calm greenery.'}
+                ? 'कुटुंबासोबत निवांत जेवणासाठी निसर्गाच्या सान्निध्यातील अस्सल चुलीवरचं फॅमिली रेस्टॉरंट.'
+                : 'An authentic wood-fired chulha family restaurant serving homestyle food amidst nature.'}
             </p>
             <div className="mt-5 flex gap-3">
               <a
