@@ -23,8 +23,8 @@ export const site = {
     en: 'Hotel Jivhala – Taste of affection, warmth of the heart!',
   },
   specialNote: {
-    mr: 'गावरान कोंबडा तयार करून मिळेल · थाळीत भाकरी आणि चपाती दोन्ही मिळतील.',
-    en: 'Gavran country chicken prepared to order · Both Bhakri & Chapati served in Thali.',
+    mr: 'थाळीत अमर्यादित भाकरी, भात व रस्सा (भाकरी व चपाती दोन्ही) · गावरान कोंबडा ऑर्डरप्रमाणे तयार करून मिळेल.',
+    en: 'Unlimited Bhakri, Rice & Rassa in Thalis (both Bhakri & Chapati) · Gavran Kombda prepared to order.',
   },
   phone: '+919850104188',
   phoneDisplay: '9850104188 / 9145104188',
@@ -76,47 +76,62 @@ export type Specialty = {
 
 export const specialties: Specialty[] = [
   {
-    name: { mr: 'मटण थाळी', en: 'Mutton Thali' },
-    description: {
-      mr: 'गावरान मटण रस्सा, आळणी रस्सा, सुक्का मटण, भाकरी व चपाती दोन्ही, भात आणि कोशिंबीर.',
-      en: 'Gavran mutton rassa, aalni rassa, sukka mutton, both bhakri & chapati, rice and koshimbir.',
-    },
-    image: '/images/mutton-thali.jpg',
-    tag: { mr: 'सर्वाधिक लोकप्रिय', en: 'Most Popular' },
-  },
-  {
-    name: { mr: 'चिकन थाळी', en: 'Chicken Thali' },
-    description: {
-      mr: 'कोथिंबीर-कांद्याच्या वाटणातला चिकन रस्सा, आळणी रस्सा, भाकरी व चपाती दोन्ही, भात आणि कोशिंबीर.',
-      en: 'Homestyle chicken rassa, aalni rassa, both bhakri & chapati, steamed rice and koshimbir.',
-    },
-    image: '/images/chicken-thali.jpg',
-    tag: { mr: 'खास', en: 'Special' },
-  },
-  {
     name: { mr: 'व्हेज थाळी', en: 'Veg Thali' },
     description: {
-      mr: 'वरण-भात, भाजी, चपाती/भाकरी, लोणचं, पापड आणि गोड पदार्थ.',
-      en: 'Varan-bhat, veg curry, chapati/bhakri, pickle, papad and sweet.',
+      mr: 'वरण-भात, भाजी, अमर्यादित चपाती/भाकरी, लोणचं, पापड आणि गोड पदार्थ.',
+      en: 'Varan-bhat, veg curry, unlimited chapati/bhakri, pickle, papad and sweet.',
     },
+    price: '₹150',
     image: '/images/veg-thali.jpg',
     tag: { mr: 'घरगुती', en: 'Homestyle' },
   },
   {
+    name: { mr: 'मटण थाळी', en: 'Mutton Thali' },
+    description: {
+      mr: 'गावरान मटण रस्सा, आळणी रस्सा, सुक्का मटण, अमर्यादित भाकरी/चपाती, भात व कोशिंबीर.',
+      en: 'Gavran mutton rassa, aalni rassa, sukka mutton, unlimited bhakri/chapati, rice and koshimbir.',
+    },
+    price: '₹300',
+    image: '/images/mutton-thali.jpg',
+    tag: { mr: 'सर्वाधिक लोकप्रिय', en: 'Most Popular' },
+  },
+  {
+    name: { mr: 'गावरान थाळी', en: 'Gavran Thali' },
+    description: {
+      mr: 'अस्सल चुलीवरची गावरान कोंबडी रस्सा, सुक्का, अमर्यादित भाकरी, भात व कोशिंबीर.',
+      en: 'Authentic chulha Gavran chicken rassa, sukka, unlimited bhakri, rice and koshimbir.',
+    },
+    price: '₹350',
+    image: '/images/gavran-kombda.jpg',
+    tag: { mr: 'खास', en: 'Special' },
+  },
+  {
+    name: { mr: 'चिकन थाळी', en: 'Chicken Thali' },
+    description: {
+      mr: 'चिकन रस्सा, आळणी रस्सा, सुक्का, अमर्यादित भाकरी/चपाती, भात व कोशिंबीर.',
+      en: 'Chicken rassa, aalni rassa, sukka, unlimited bhakri/chapati, rice and koshimbir.',
+    },
+    price: '₹180',
+    image: '/images/chicken-thali.jpg',
+    tag: { mr: 'लोकप्रिय', en: 'Popular' },
+  },
+  {
     name: { mr: 'फिश थाळी', en: 'Fish Thali' },
     description: {
-      mr: 'गावरान मासे करी, तळलेला मासा, भाकरी व चपाती दोन्ही, भात आणि सोलकढी.',
-      en: 'Traditional fish curry, crispy fried fish, both bhakri & chapati, rice and solkadhi.',
+      mr: 'मासे करी, तळलेला मासा, अमर्यादित भाकरी/चपाती व भात.',
+      en: 'Fish curry, crispy fried fish, unlimited bhakri/chapati and rice.',
     },
+    price: '₹180',
     image: '/images/fish-fry.jpg',
   },
   {
     name: { mr: 'गावरान कोंबडा', en: 'Gavran Kombda' },
     description: {
-      mr: 'खास ऑर्डरप्रमाणे ताजा गावरान कोंबडा घरगुती मसाल्यात तयार करून मिळेल.',
-      en: 'Fresh country chicken (Gavran Kombda) cooked to order in traditional spices.',
+      mr: 'खास ऑर्डरप्रमाणे ताजा गावरान कोंबडा (फक्त रस्सा — भाकरी व भात स्वतंत्र मिळेल).',
+      en: 'Fresh Gavran Kombda prepared to order (rassa only — bhakri & rice separate).',
     },
-    image: '/images/gavran-kombda.jpg',
+    price: '₹1000',
+    image: '/images/chulformakingrassa.jpeg',
     tag: { mr: 'ऑर्डरप्रमाणे', en: 'Made to Order' },
   },
 ];
@@ -140,42 +155,56 @@ export type MenuCategory = {
 export const menuCategories: MenuCategory[] = [
   {
     id: 'thali',
-    label: { mr: 'थाली सिस्टीम', en: 'Thali System' },
+    label: { mr: 'थाळी सिस्टीम', en: 'Thali System' },
     items: [
       {
-        name: { mr: 'मटण थाळी', en: 'Mutton Thali' },
+        name: { mr: 'व्हेज थाळी', en: 'Veg Thali' },
         description: {
-          mr: 'गावरान मटण रस्सा, आळणी रस्सा, मटण सुक्का, चुलीवरची भाकरी आणि चपाती दोन्ही, भात व कोशिंबीर.',
-          en: 'Gavran mutton rassa, aalni rassa, mutton sukka, both chulha bhakri & chapati, rice and koshimbir.',
+          mr: 'वरण-भात, भाजी, अमर्यादित चपाती/भाकरी, लोणचं, पापड आणि गोड पदार्थ.',
+          en: 'Varan-bhat, veg curry, unlimited chapati/bhakri, pickle, papad and sweet.',
         },
-        image: '/images/mutton-thali.jpg',
-        tag: { mr: 'सर्वाधिक लोकप्रिय', en: 'Most Popular' },
+        price: '₹150',
+        image: '/images/veg-thali.jpg',
+        tag: { mr: 'घरगुती', en: 'Homestyle' },
       },
       {
         name: { mr: 'चिकन थाळी', en: 'Chicken Thali' },
         description: {
-          mr: 'चिकन रस्सा, आळणी रस्सा, चिकन सुक्का, चुलीवरची भाकरी आणि चपाती दोन्ही, भात व कोशिंबीर.',
-          en: 'Chicken rassa, aalni rassa, chicken sukka, both chulha bhakri & chapati, rice and koshimbir.',
+          mr: 'चिकन रस्सा, आळणी रस्सा, चिकन सुक्का, अमर्यादित भाकरी/चपाती व भात.',
+          en: 'Chicken rassa, aalni rassa, chicken sukka, unlimited bhakri/chapati & rice.',
         },
+        price: '₹180',
         image: '/images/chicken-thali.jpg',
         tag: { mr: 'लोकप्रिय', en: 'Popular' },
       },
       {
-        name: { mr: 'फिश थाळी', en: 'Fish Thali' },
+        name: { mr: 'मटण थाळी', en: 'Mutton Thali' },
         description: {
-          mr: 'मासे करी, कुरकुरीत फिश फ्राय, भाकरी आणि चपाती दोन्ही, भात व लिंबू-कांदा.',
-          en: 'Fish curry, crispy fish fry, both bhakri & chapati, steamed rice and salad.',
+          mr: 'गावरान मटण रस्सा, आळणी रस्सा, मटण सुक्का, अमर्यादित भाकरी/चपाती व भात.',
+          en: 'Gavran mutton rassa, aalni rassa, mutton sukka, unlimited bhakri/chapati & rice.',
         },
-        image: '/images/fish-fry.jpg',
+        price: '₹300',
+        image: '/images/mutton-thali.jpg',
+        tag: { mr: 'सर्वाधिक लोकप्रिय', en: 'Most Popular' },
       },
       {
-        name: { mr: 'व्हेज थाळी', en: 'Veg Thali' },
+        name: { mr: 'गावरान थाळी', en: 'Gavran Thali' },
         description: {
-          mr: 'वरण-भात, भाजी, चपाती/भाकरी, लोणचं, पापड आणि गोड पदार्थ.',
-          en: 'Varan-bhat, veg curry, chapati/bhakri, pickle, papad and sweet.',
+          mr: 'चुलीवरचा गावरान कोंबडा रस्सा, सुक्का, अमर्यादित भाकरी/चपाती व भात.',
+          en: 'Chulha Gavran chicken rassa, sukka, unlimited bhakri/chapati & rice.',
         },
-        image: '/images/veg-thali.jpg',
-        tag: { mr: 'घरगुती', en: 'Homestyle' },
+        price: '₹350',
+        image: '/images/gavran-kombda.jpg',
+        tag: { mr: 'खास', en: 'Special' },
+      },
+      {
+        name: { mr: 'फिश थाळी', en: 'Fish Thali' },
+        description: {
+          mr: 'मासे करी, कुरकुरीत फिश फ्राय, अमर्यादित भाकरी/चपाती, भात व लिंबू-कांदा.',
+          en: 'Fish curry, crispy fish fry, unlimited bhakri/chapati, rice and salad.',
+        },
+        price: '₹180',
+        image: '/images/fish-fry.jpg',
       },
     ],
   },
@@ -184,13 +213,109 @@ export const menuCategories: MenuCategory[] = [
     label: { mr: 'बिर्याणी', en: 'Biryani' },
     items: [
       {
-        name: { mr: 'बिर्याणी', en: 'Biryani' },
+        name: { mr: 'चिकन बिर्याणी', en: 'Chicken Biryani' },
         description: {
-          mr: 'बासमती तांदळात घरगुती मसाल्यांची दम दिलेली सुगंधी बिर्याणी.',
-          en: 'Aromatic basmati dum biryani slow-cooked with homestyle spices.',
+          mr: 'बासमती तांदळात दम दिलेली खमंग चिकन बिर्याणी — फुल ₹400 / हाफ ₹200.',
+          en: 'Aromatic basmati chicken dum biryani — Full ₹400 / Half ₹200.',
         },
+        price: '₹400 / ₹200',
         image: '/images/biryaniimage.png',
         tag: { mr: 'लोकप्रिय', en: 'Popular' },
+      },
+      {
+        name: { mr: 'मटण बिर्याणी', en: 'Mutton Biryani' },
+        description: {
+          mr: 'गावरान मटणाची सुगंधी दम बिर्याणी — फुल ₹500 / हाफ ₹250.',
+          en: 'Flavorful gavran mutton dum biryani — Full ₹500 / Half ₹250.',
+        },
+        price: '₹500 / ₹250',
+        image: '/images/biryaniimage.png',
+        tag: { mr: 'खास', en: 'Special' },
+      },
+      {
+        name: { mr: 'मटण १ किलो बिर्याणी (८ माणसे)', en: 'Mutton 1 KG Biryani (8 Persons)' },
+        description: {
+          mr: 'कुटुंब व ग्रुपसाठी ८ जणांसाठी खास १ किलो मटण दम बिर्याणी.',
+          en: 'Special 1 KG Mutton Dum Biryani serving 8 people.',
+        },
+        price: '₹1600',
+        image: '/images/biryaniimage.png',
+        tag: { mr: 'पार्टी स्पेशल', en: 'Party Pack' },
+      },
+    ],
+  },
+  {
+    id: 'fry',
+    label: { mr: 'फ्राय प्लेट व रस्सा', en: 'Fry Plates & Specials' },
+    items: [
+      {
+        name: { mr: 'मच्छी फ्राय (१ पीस प्लेट)', en: 'Macchi Fry (1 Piece Plate)' },
+        description: {
+          mr: 'घरगुती मसाला व रव्यात तळलेला कुरकुरीत मासा (१ पीस प्लेट).',
+          en: 'Crispy spiced shallow-fried fish (1 piece per plate).',
+        },
+        price: '₹100',
+        image: '/images/fish-fry.jpg',
+      },
+      {
+        name: { mr: 'चिकन फ्राय प्लेट', en: 'Chicken Fry Plate' },
+        description: {
+          mr: 'कांदा-मसाल्यात परतलेलं खमंग चिकन फ्राय प्लेट.',
+          en: 'Spicy homestyle roasted chicken fry plate.',
+        },
+        price: '₹100',
+        image: '/images/chicken-fry.jpg',
+      },
+      {
+        name: { mr: 'मटण फ्राय प्लेट', en: 'Mutton Fry Plate' },
+        description: {
+          mr: 'गावरान मसाल्यात परतलेलं झणझणीत मटण फ्राय प्लेट.',
+          en: 'Rich gavran-spiced mutton fry plate.',
+        },
+        price: '₹200',
+        image: '/images/mutton-fry.jpg',
+      },
+    ],
+  },
+  {
+    id: 'breads',
+    label: { mr: 'भाकरी, चपाती आणि भात', en: 'Bhakri, Chapati & Rice' },
+    items: [
+      {
+        name: { mr: 'ज्वारी भाकरी', en: 'Jowar Bhakri' },
+        description: {
+          mr: 'चुलीवरची गरमागरम व मऊ ज्वारीची भाकरी (प्रति नग).',
+          en: 'Fresh wood-fired jowar bhakri (per piece).',
+        },
+        price: '₹30',
+        image: '/images/bhakriand chul.jpeg',
+      },
+      {
+        name: { mr: 'बाजरी भाकरी', en: 'Bajra Bhakri' },
+        description: {
+          mr: 'चुलीवरची खमंग बाजरीची भाकरी (प्रति नग).',
+          en: 'Traditional wood-fired bajra bhakri (per piece).',
+        },
+        price: '₹25',
+        image: '/images/bajra-bhakri.jpg',
+      },
+      {
+        name: { mr: 'चपाती', en: 'Chapati' },
+        description: {
+          mr: 'गरमागरम घरगुती गव्हाची चपाती (प्रति नग).',
+          en: 'Soft homestyle wheat chapati (per piece).',
+        },
+        price: '₹20',
+        image: '/images/chapati.jpg',
+      },
+      {
+        name: { mr: 'बासमती भात (प्लेट)', en: 'Basmati Rice (Plate)' },
+        description: {
+          mr: 'गरमागरम वाफवलेला बासमती भात प्लेट.',
+          en: 'Steamed basmati rice plate.',
+        },
+        price: '₹50',
+        image: '/images/basmati-rice.jpg',
       },
     ],
   },
@@ -201,9 +326,10 @@ export const menuCategories: MenuCategory[] = [
       {
         name: { mr: 'गावरान कोंबडा बनवून मिळेल', en: 'Gavran Kombda (Prepared to Order)' },
         description: {
-          mr: 'चुलीवर ताज्या गावरान मसाल्यात गावरान कोंबडा खास ऑर्डरप्रमाणे बनवून मिळेल.',
-          en: 'Fresh country chicken (Gavran Kombda) cooked to order over wood-fired chulha.',
+          mr: 'चुलीवर फक्त गावरान कोंबड्याचा रस्सा तयार करून मिळेल (भाकरी व भात स्वतंत्र घ्यावे लागेल).',
+          en: 'Whole Gavran Kombda rassa prepared to order on chulha (bhakri & rice ordered separately).',
         },
+        price: '₹1000',
         image: '/images/gavran-kombda.jpg',
         tag: { mr: 'खास आकर्षण', en: 'House Special' },
       },
