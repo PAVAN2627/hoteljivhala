@@ -51,8 +51,9 @@ export const site = {
 export const waLink = (lang: Lang = 'mr', message?: string) =>
   `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(message ?? site.whatsappMessage[lang])}`;
 
-export const mapEmbedUrl = `https://www.google.com/maps?q=${encodeURIComponent(site.mapQuery)}&output=embed`;
-export const mapDirectionsUrl = 'https://maps.app.goo.gl/ZMXBAVVeaMUNB2Yp6?g_st=ac';
+export const mapEmbedUrl =
+  'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d176654.80191257346!2d74.08292008536495!3d17.443928333443775!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc22900242d672b%3A0xda94a0e3a2a63c4b!2sHotel!5e0!3m2!1sen!2sin!4v1797672044927!5m2!1sen!2sin';
+export const mapDirectionsUrl = 'https://maps.app.goo.gl/dPbJBTKu9czoeZvT8';
 
 export const navLinks: { label: Bi; href: string }[] = [
   { label: { mr: 'मुख्यपृष्ठ', en: 'Home' }, href: '#/' },
