@@ -33,7 +33,7 @@ export function PageHeader({
           </p>
         )}
         <nav aria-label="Breadcrumb" className="mt-5 text-xs text-cream/60 sm:text-sm">
-          <a href="#/" className="transition-colors hover:text-brass-light">
+          <a href="/" className="transition-colors hover:text-brass-light">
             {lang === 'mr' ? 'मुख्यपृष्ठ' : 'Home'}
           </a>
           <span className="mx-2">/</span>

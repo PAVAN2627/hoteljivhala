@@ -15,7 +15,60 @@ import { GalleryPage } from '@/components/GalleryPage';
 import { PageHeader } from '@/components/PageHeader';
 import { FloatingWhatsApp } from '@/components/WhatsAppButton';
 import { useReveal } from '@/hooks/useReveal';
-import { useHashRoute } from '@/hooks/useHashRoute';
+import { useApp } from '@/context/AppContext';
+import { useHashRoute, type Page as RoutePage } from '@/hooks/useHashRoute';
+
+const seoMeta: Record<RoutePage, { path: string; titleMr: string; titleEn: string; descMr: string; descEn: string }> = {
+  home: {
+    path: '/',
+    titleMr: 'Hotel Jivhala | हॉटेल जिव्हाळा – फॅमिली रेस्टॉरंट · घरगुती जेवणाची उत्तम चव',
+    titleEn: 'Hotel Jivhala | Family Restaurant – Authentic Chulha Maharashtrian Food, Karad',
+    descMr: 'हॉटेल जिव्हाळा (फॅमिली रेस्टॉरंट) – चुलीवरचं अस्सल जेवण, व्हेज, चिकन, मटण, गावरान व फिश थाळी. शिरगाव फाटा, काशीळ पाली रोड, कराड.',
+    descEn: 'Hotel Jivhala Family Restaurant – Wood-fired chulha Veg, Chicken, Mutton, Gavran & Fish Thali with unlimited bhakri & rice. Shirgaon Fata, Karad.',
+  },
+  about: {
+    path: '/about',
+    titleMr: 'आमच्याबद्दल | हॉटेल जिव्हाळा – फॅमिली रेस्टॉरंट, कराड',
+    titleEn: 'About Us | Hotel Jivhala Family Restaurant, Karad',
+    descMr: 'हॉटेल जिव्हाळाची गोष्ट – चुलीवरची भाकरी, गावरान मसाले आणि घरगुती आपुलकीची सेवा.',
+    descEn: 'The story of Hotel Jivhala – wood-fired bhakri, gavran spices and heartfelt family hospitality.',
+  },
+  menu: {
+    path: '/menu',
+    titleMr: 'मेनू व दर | हॉटेल जिव्हाळा – व्हेज, चिकन, मटण, गावरान व फिश थाळी',
+    titleEn: 'Menu & Prices | Hotel Jivhala – Veg, Chicken, Mutton, Gavran & Fish Thali',
+    descMr: 'हॉटेल जिव्हाळा संपूर्ण मेनू व दर – व्हेज थाळी ₹150, चिकन थाळी ₹180, मटण थाळी ₹300, गावरान थाळी ₹350, बिर्याणी व गावरान कोंबडा.',
+    descEn: 'Full menu and rates at Hotel Jivhala – Veg Thali ₹150, Chicken Thali ₹180, Mutton Thali ₹300, Gavran Thali ₹350, Biryani & Fry Plates.',
+  },
+  facilities: {
+    path: '/facilities',
+    titleMr: 'सुविधा | हॉटेल जिव्हाळा – पार्किंग, फॅमिली हॉल, शेकोटी व चूल',
+    titleEn: 'Facilities | Hotel Jivhala – Parking, Family Hall, Bonfire & Chulha',
+    descMr: 'प्रशस्त पार्किंग, मोकळी व आतील फॅमिली बैठक व्यवस्था, स्वच्छ प्रसाधनगृह आणि संध्याकाळी शेकोटीची सोय.',
+    descEn: 'Spacious parking, indoor & open-air family seating, clean washrooms, handwash station and evening bonfire.',
+  },
+  gallery: {
+    path: '/gallery',
+    titleMr: 'गॅलरी | हॉटेल जिव्हाळा – शिरगाव फाटा, कराड',
+    titleEn: 'Gallery | Hotel Jivhala – Shirgaon Fata, Karad',
+    descMr: 'हॉटेल जिव्हाळाचे खरे फोटो – परिसर, चुलीवरचं जेवण, बैठक व्यवस्था, पार्किंग आणि सुविधा.',
+    descEn: 'Real photos of Hotel Jivhala – exterior, wood-fired chulha cooking, dining hall, parking and facilities.',
+  },
+  reviews: {
+    path: '/',
+    titleMr: 'Hotel Jivhala | हॉटेल जिव्हाळा – फॅमिली रेस्टॉरंट',
+    titleEn: 'Hotel Jivhala | Family Restaurant – Karad',
+    descMr: 'हॉटेल जिव्हाळा – चुलीवरचं अस्सल जेवण, शिरगाव फाटा, कराड.',
+    descEn: 'Hotel Jivhala Family Restaurant – Shirgaon Fata, Karad.',
+  },
+  contact: {
+    path: '/contact',
+    titleMr: 'संपर्क व पत्ता | हॉटेल जिव्हाळा – शिरगाव फाटा, काशीळ पाली रोड, कराड',
+    titleEn: 'Contact & Directions | Hotel Jivhala – Shirgaon Fata, Karad 415109',
+    descMr: 'पत्ता: शिरगाव फाटा, काशीळ पाली रोड, ता. कराड, जि. सातारा – ४१५१०९. संपर्क: 9850104188 / 9145104188.',
+    descEn: 'Address: Shirgaon Fata, Kashil Pali Road, Karad, Satara 415109. Call: 9850104188 / 9145104188.',
+  },
+};
 
 function HomePage() {
   return (
@@ -95,11 +148,21 @@ function ContactPage() {
 
 function Page() {
   const { page } = useHashRoute();
+  const { lang } = useApp();
   useReveal(page);
 
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior });
-  }, [page]);
+    const meta = seoMeta[page];
+    document.documentElement.lang = lang;
+    document.title = lang === 'mr' ? meta.titleMr : meta.titleEn;
+
+    const descEl = document.querySelector('meta[name="description"]');
+    if (descEl) descEl.setAttribute('content', lang === 'mr' ? meta.descMr : meta.descEn);
+
+    const canonicalEl = document.querySelector('link[rel="canonical"]');
+    if (canonicalEl) canonicalEl.setAttribute('href', `https://hoteljivhala.in${meta.path}`);
+  }, [page, lang]);
 
   const renderPage = () => {
     switch (page) {

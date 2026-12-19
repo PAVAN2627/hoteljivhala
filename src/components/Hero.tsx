@@ -13,6 +13,8 @@ export function Hero() {
         <img
           src="/images/hotelhero.jpeg"
           alt={lang === 'mr' ? 'हॉटेल जिव्हाळा — काशीळ पाली रोड, शिरगाव फाटा' : 'Hotel Jivhala — Kashil Pali Road, Shirgaon Phata'}
+          fetchPriority="high"
+          decoding="async"
           className="h-full w-full object-cover object-center"
         />
         {/* Keep top & center bright so the real hotel & banner stay clearly visible */}
@@ -58,7 +60,7 @@ export function Hero() {
             style={{ animationDelay: '240ms' }}
           >
             <a
-              href="#/menu"
+              href="/menu"
               className="group inline-flex items-center justify-center gap-2 rounded-full bg-terra px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-terra-dark sm:px-7 sm:py-3.5 sm:text-base"
             >
               {lang === 'mr' ? 'मेनू पहा' : 'Explore Menu'}

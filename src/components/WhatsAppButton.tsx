@@ -16,7 +16,7 @@ export function WhatsAppButton({ lang = 'mr', message, className = '', showLabel
       target="_blank"
       rel="noopener noreferrer"
       aria-label="WhatsApp Enquiry"
-      className={`inline-flex items-center gap-2 rounded-full bg-[#1E8E49] px-5 py-3 font-semibold text-white transition-colors hover:bg-[#18763C] ${className}`}
+      className={`inline-flex items-center gap-2 rounded-full bg-[#147A3C] px-5 py-3 font-semibold text-white transition-colors hover:bg-[#106531] ${className}`}
     >
       <MessageCircle className="h-4 w-4" />
       {showLabel && <span>{lang === 'mr' ? 'WhatsApp विचारपूस' : 'WhatsApp Enquiry'}</span>}
@@ -37,7 +37,7 @@ export function FloatingWhatsApp() {
         target="_blank"
         rel="noopener noreferrer"
         aria-label="WhatsApp Enquiry"
-        className="fixed bottom-6 right-6 z-40 hidden items-center gap-2.5 rounded-full bg-[#1E8E49] px-5 py-3 text-sm font-semibold text-white shadow-lg transition-transform duration-200 hover:-translate-y-0.5 hover:bg-[#18763C] sm:flex"
+        className="fixed bottom-6 right-6 z-40 hidden items-center gap-2.5 rounded-full bg-[#147A3C] px-5 py-3 text-sm font-semibold text-white shadow-lg transition-transform duration-200 hover:-translate-y-0.5 hover:bg-[#106531] sm:flex"
       >
         <MessageCircle className="h-5 w-5" />
         <span>{lang === 'mr' ? 'WhatsApp संपर्क' : 'WhatsApp'}</span>
@@ -48,7 +48,7 @@ export function FloatingWhatsApp() {
         className="fixed inset-x-0 bottom-0 z-40 grid grid-cols-5 border-t border-forest/15 bg-cream/95 backdrop-blur-md dark:border-cream/15 dark:bg-forest-dark/95 sm:hidden"
       >
         <a
-          href="#/"
+          href="/"
           className="flex flex-col items-center justify-center gap-1 py-2.5 text-[11px] font-medium text-forest dark:text-cream"
         >
           <Home className="h-4 w-4 text-terra" />
@@ -62,7 +62,7 @@ export function FloatingWhatsApp() {
           <span>{lang === 'mr' ? 'कॉल' : 'Call'}</span>
         </a>
         <a
-          href="#/menu"
+          href="/menu"
           className="flex flex-col items-center justify-center gap-1 py-2.5 text-[11px] font-medium text-forest dark:text-cream"
         >
           <Utensils className="h-4 w-4 text-terra" />
@@ -81,7 +81,7 @@ export function FloatingWhatsApp() {
           href={waLink(lang)}
           target="_blank"
           rel="noopener noreferrer"
-          className="flex flex-col items-center justify-center gap-1 bg-[#1E8E49] py-2.5 text-[11px] font-semibold text-white"
+          className="flex flex-col items-center justify-center gap-1 bg-[#147A3C] py-2.5 text-[11px] font-semibold text-white"
         >
           <MessageCircle className="h-4 w-4" />
           <span>WhatsApp</span>

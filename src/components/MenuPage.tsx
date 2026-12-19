@@ -13,6 +13,7 @@ function MenuCard({ item, categoryLabel }: { item: MenuItem; categoryLabel: stri
           src={item.image}
           alt={bi(item.name, lang)}
           loading="lazy"
+          decoding="async"
           className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
         />
         {item.tag && (

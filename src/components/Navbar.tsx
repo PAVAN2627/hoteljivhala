@@ -30,8 +30,8 @@ export function Navbar() {
   }, [page]);
 
   const isActive = (href: string) => {
-    if (href === '#/') return page === 'home';
-    return href === `#/${page}`;
+    if (href === '/') return page === 'home';
+    return href === `/${page}`;
   };
 
   return (
@@ -42,11 +42,13 @@ export function Navbar() {
         }`}
       >
         <nav className="mx-auto flex max-w-7xl items-center justify-between gap-2 px-3 py-2.5 sm:px-6 lg:px-8">
-          <a href="#/" className="flex shrink-0 items-center gap-2.5" onClick={() => setOpen(false)}>
+          <a href="/" className="flex shrink-0 items-center gap-2.5" onClick={() => setOpen(false)}>
             <span className="flex h-10 items-center rounded-xl bg-white px-2 py-1 shadow-sm ring-1 ring-forest/10 sm:h-11 sm:px-2.5">
               <img
                 src="/images/logo-nav.png"
                 alt="हॉटेल जिव्हाळा"
+                width={160}
+                height={76}
                 className="h-8 w-auto object-contain sm:h-9"
               />
             </span>

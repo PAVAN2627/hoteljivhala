@@ -12,6 +12,7 @@ function MenuCard({ item, categoryLabel }: { item: MenuItem; categoryLabel: stri
           src={item.image}
           alt={bi(item.name, lang)}
           loading="lazy"
+          decoding="async"
           className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
         />
         {item.tag && (
@@ -72,7 +73,7 @@ export function MenuPreview() {
 
         <div className="reveal mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row sm:gap-4">
           <a
-            href="#/menu"
+            href="/menu"
             className="group inline-flex w-full items-center justify-center gap-2 rounded-full bg-terra px-7 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-terra-dark sm:w-auto sm:text-base"
           >
             {lang === 'mr' ? 'सर्व मेनू पहा' : 'View All Menu'}

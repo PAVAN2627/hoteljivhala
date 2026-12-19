@@ -24,7 +24,7 @@ export function GalleryPreview() {
             </p>
           </div>
           <a
-            href="#/gallery"
+            href="/gallery"
             className="group inline-flex shrink-0 items-center gap-1.5 text-sm font-semibold text-forest transition-colors hover:text-terra dark:text-cream dark:hover:text-terra-light"
           >
             {lang === 'mr' ? 'सर्व फोटो पहा' : 'View all photos'}
@@ -36,17 +36,18 @@ export function GalleryPreview() {
           {preview.map((img) => (
             <a
               key={img.src}
-              href="#/gallery"
+              href="/gallery"
               className="group relative aspect-[4/3] overflow-hidden rounded-2xl"
             >
               <img
                 src={img.src}
                 alt={bi(img.alt, lang)}
                 loading="lazy"
+                decoding="async"
                 className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
               />
               <div className="absolute inset-0 flex items-end bg-gradient-to-t from-forest-dark/75 via-transparent to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100">
-                <span className="p-3 text-left text-xs font-medium text-cream sm:p-4 sm:text-sm">
+                <span aria-hidden="true" className="p-3 text-left text-xs font-medium text-cream sm:p-4 sm:text-sm">
                   {bi(img.alt, lang)}
                 </span>
               </div>

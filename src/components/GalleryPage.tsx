@@ -57,6 +57,7 @@ export function GalleryPage() {
                   src={img.src}
                   alt={bi(img.alt, lang)}
                   loading="lazy"
+                  decoding="async"
                   className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 flex items-end bg-gradient-to-t from-forest-dark/75 via-transparent to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100">

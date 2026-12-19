@@ -25,7 +25,7 @@ export default {
         },
         terra: {
           DEFAULT: '#B55835',
-          dark: '#944427',
+          dark: '#8E3D20',
           light: '#CE7654',
         },
         brass: {

@@ -13,6 +13,7 @@ function SpecialtyCard({ item }: { item: Specialty }) {
           src={item.image}
           alt={bi(item.name, lang)}
           loading="lazy"
+          decoding="async"
           className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
         />
         {item.tag && (
@@ -26,7 +27,7 @@ function SpecialtyCard({ item }: { item: Specialty }) {
           <div className="flex items-baseline justify-between gap-2">
             <h3 className="font-display text-lg font-bold text-forest dark:text-cream">{bi(item.name, lang)}</h3>
             {item.price && (
-              <span className="shrink-0 font-display text-sm font-bold text-terra dark:text-terra-light">
+              <span className="shrink-0 font-display text-sm font-bold text-terra-dark dark:text-terra-light">
                 {item.price}
               </span>
             )}
@@ -79,8 +80,8 @@ export function Specialties() {
     <section id="specialties" className="bg-cream-dark py-14 dark:bg-forest sm:py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="reveal flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
-          <div className="max-w-xl">
-            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-terra dark:text-terra-light">
+        <div className="max-w-xl">
+            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-terra-dark dark:text-terra-light">
               {lang === 'mr' ? 'हॉटेल जिव्हाळा खास' : 'Guest Favourites'}
             </p>
             <h2 className="mt-2 font-display text-2xl font-bold text-forest text-balance dark:text-cream sm:text-4xl">
@@ -93,7 +94,7 @@ export function Specialties() {
             </p>
           </div>
           <a
-            href="#/menu"
+            href="/menu"
             className="group inline-flex shrink-0 items-center gap-1.5 text-sm font-semibold text-forest transition-colors hover:text-terra dark:text-cream dark:hover:text-terra-light"
           >
             {lang === 'mr' ? 'संपूर्ण मेनू पहा' : 'View full menu'}

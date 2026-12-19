@@ -56,12 +56,12 @@ export const mapEmbedUrl =
 export const mapDirectionsUrl = 'https://maps.app.goo.gl/dPbJBTKu9czoeZvT8';
 
 export const navLinks: { label: Bi; href: string }[] = [
-  { label: { mr: 'मुख्यपृष्ठ', en: 'Home' }, href: '#/' },
-  { label: { mr: 'आमच्याबद्दल', en: 'About Us' }, href: '#/about' },
-  { label: { mr: 'मेनू', en: 'Menu' }, href: '#/menu' },
-  { label: { mr: 'सुविधा', en: 'Facilities' }, href: '#/facilities' },
-  { label: { mr: 'गॅलरी', en: 'Gallery' }, href: '#/gallery' },
-  { label: { mr: 'संपर्क', en: 'Contact' }, href: '#/contact' },
+  { label: { mr: 'मुख्यपृष्ठ', en: 'Home' }, href: '/' },
+  { label: { mr: 'आमच्याबद्दल', en: 'About Us' }, href: '/about' },
+  { label: { mr: 'मेनू', en: 'Menu' }, href: '/menu' },
+  { label: { mr: 'सुविधा', en: 'Facilities' }, href: '/facilities' },
+  { label: { mr: 'गॅलरी', en: 'Gallery' }, href: '/gallery' },
+  { label: { mr: 'संपर्क', en: 'Contact' }, href: '/contact' },
 ];
 
 // ------------------------- Popular Dishes (Thali System) -------------------------
