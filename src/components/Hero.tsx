@@ -51,8 +51,8 @@ export function Hero() {
             style={{ animationDelay: '160ms' }}
           >
             {lang === 'mr'
-              ? 'व्हेज थाळी, चिकन थाळी, मटण थाळी, गावरान थाळी, फिश थाळी, बिर्याणी आणि खास गावरान कोंबडा बनवून मिळेल. थाळीत अमर्यादित भाकरी, भात व रस्सा!'
-              : 'Veg Thali, Chicken Thali, Mutton Thali, Gavran Thali, Fish Thali, Biryani, and Gavran Kombda prepared to order — with unlimited bhakri, rice & rassa in thalis!'}
+              ? 'काशीळ, पाली आणि शिरगाव फाटा (काशीळ पाली रोड) जवळ चुलीवरच्या अस्सल घरगुती जेवणाचं उत्तम फॅमिली रेस्टॉरंट. व्हेज, चिकन, मटण, गावरान व फिश थाळी (अमर्यादित भाकरी, भात व रस्सा).'
+              : 'Your favourite family restaurant near Kashil, Pali, and Shirgaon Fata on Kashil Pali Road, Karad. Wood-fired chulha Veg, Chicken, Mutton, Gavran & Fish Thali with unlimited bhakri, rice & rassa.'}
           </p>
 
           <div

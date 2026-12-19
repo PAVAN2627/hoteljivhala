@@ -21,10 +21,10 @@ import { useHashRoute, type Page as RoutePage } from '@/hooks/useHashRoute';
 const seoMeta: Record<RoutePage, { path: string; titleMr: string; titleEn: string; descMr: string; descEn: string }> = {
   home: {
     path: '/',
-    titleMr: 'Hotel Jivhala | हॉटेल जिव्हाळा – फॅमिली रेस्टॉरंट · घरगुती जेवणाची उत्तम चव',
-    titleEn: 'Hotel Jivhala | Family Restaurant – Authentic Chulha Maharashtrian Food, Karad',
-    descMr: 'हॉटेल जिव्हाळा (फॅमिली रेस्टॉरंट) – चुलीवरचं अस्सल जेवण, व्हेज, चिकन, मटण, गावरान व फिश थाळी. शिरगाव फाटा, काशीळ पाली रोड, कराड.',
-    descEn: 'Hotel Jivhala Family Restaurant – Wood-fired chulha Veg, Chicken, Mutton, Gavran & Fish Thali with unlimited bhakri & rice. Shirgaon Fata, Karad.',
+    titleMr: 'हॉटेल जिव्हाळा | काशीळ, पाली रोड व शिरगाव फाटा जवळ उत्तम फॅमिली रेस्टॉरंट',
+    titleEn: 'Hotel Jivhala | Best Family Restaurant & Hotel Near Kashil, Pali & Kashil Pali Road',
+    descMr: 'काशीळ, पाली आणि शिरगाव फाटा (ता. कराड) जवळ चुलीवरचं अस्सल घरगुती जेवण व फॅमिली रेस्टॉरंट – व्हेज, चिकन, मटण, गावरान व फिश थाळी.',
+    descEn: 'Best hotel & family restaurant near Kashil, Pali, and Shirgaon Fata on Kashil Pali Road, Karad. Chulha Veg, Chicken, Mutton, Gavran & Fish Thali.',
   },
   about: {
     path: '/about',

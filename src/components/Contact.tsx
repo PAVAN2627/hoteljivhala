@@ -15,6 +15,11 @@ export function Contact() {
           <h2 className="mt-2 font-display text-2xl font-bold text-forest text-balance dark:text-cream sm:text-4xl">
             {lang === 'mr' ? 'हॉटेल जिव्हाळ्यात आपलं स्वागत आहे' : 'Come Share a Meal With Us'}
           </h2>
+          <p className="mt-2 text-sm text-forest/75 dark:text-cream/75 sm:text-base">
+            {lang === 'mr'
+              ? 'काशीळ, पाली आणि शिरगाव फाटा (काशीळ पाली रोड, कराड) परिसरातील कुटुंबासोबत जेवण्यासाठी उत्तम ठिकाण.'
+              : 'Conveniently located on Kashil Pali Road near Kashil, Pali, and Shirgaon Fata, Karad — ideal for families and travellers.'}
+          </p>
         </div>
 
         <div className="mt-8 grid gap-6 lg:grid-cols-12 lg:gap-8">
