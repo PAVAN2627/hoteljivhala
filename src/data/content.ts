@@ -43,7 +43,7 @@ export const site = {
   ],
   googleReviewUrl: 'https://g.page/r/your-google-review-link/review',
   social: {
-    instagram: 'https://instagram.com/',
+    instagram: 'https://www.instagram.com/hotel_jivhala_4188/',
     facebook: 'https://facebook.com/',
   },
 };
@@ -52,7 +52,7 @@ export const waLink = (lang: Lang = 'mr', message?: string) =>
   `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(message ?? site.whatsappMessage[lang])}`;
 
 export const mapEmbedUrl = `https://www.google.com/maps?q=${encodeURIComponent(site.mapQuery)}&output=embed`;
-export const mapDirectionsUrl = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(site.mapQuery)}`;
+export const mapDirectionsUrl = 'https://maps.app.goo.gl/ZMXBAVVeaMUNB2Yp6?g_st=ac';
 
 export const navLinks: { label: Bi; href: string }[] = [
   { label: { mr: 'मुख्यपृष्ठ', en: 'Home' }, href: '#/' },
@@ -60,7 +60,6 @@ export const navLinks: { label: Bi; href: string }[] = [
   { label: { mr: 'मेनू', en: 'Menu' }, href: '#/menu' },
   { label: { mr: 'सुविधा', en: 'Facilities' }, href: '#/facilities' },
   { label: { mr: 'गॅलरी', en: 'Gallery' }, href: '#/gallery' },
-  { label: { mr: 'प्रतिसाद', en: 'Reviews' }, href: '#/reviews' },
   { label: { mr: 'संपर्क', en: 'Contact' }, href: '#/contact' },
 ];
 
@@ -219,7 +218,7 @@ export const menuCategories: MenuCategory[] = [
           en: 'Aromatic basmati chicken dum biryani — Full ₹400 / Half ₹200.',
         },
         price: '₹400 / ₹200',
-        image: '/images/biryaniimage.png',
+        image: '/images/biryani.jpg',
         tag: { mr: 'लोकप्रिय', en: 'Popular' },
       },
       {
@@ -229,7 +228,7 @@ export const menuCategories: MenuCategory[] = [
           en: 'Flavorful gavran mutton dum biryani — Full ₹500 / Half ₹250.',
         },
         price: '₹500 / ₹250',
-        image: '/images/biryaniimage.png',
+        image: '/images/biryani.jpg',
         tag: { mr: 'खास', en: 'Special' },
       },
       {
@@ -239,7 +238,7 @@ export const menuCategories: MenuCategory[] = [
           en: 'Special 1 KG Mutton Dum Biryani serving 8 people.',
         },
         price: '₹1600',
-        image: '/images/biryaniimage.png',
+        image: '/images/biryani.jpg',
         tag: { mr: 'पार्टी स्पेशल', en: 'Party Pack' },
       },
     ],

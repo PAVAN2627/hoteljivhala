@@ -1,4 +1,4 @@
-import { MapPin, Phone, Clock, Instagram, Facebook } from 'lucide-react';
+import { MapPin, Phone, Clock, Instagram } from 'lucide-react';
 import { bi, mapDirectionsUrl, navLinks, site } from '@/data/content';
 import { useApp } from '@/context/AppContext';
 
@@ -21,7 +21,7 @@ export function Footer() {
           <div>
             <div className="flex items-center gap-3">
               <span className="flex h-12 items-center rounded-xl bg-white px-2.5 py-1">
-                <img src="/images/logo.png" alt="हॉटेल जिव्हाळा" className="h-10 w-auto object-contain" />
+                <img src="/images/logo-nav.png" alt="हॉटेल जिव्हाळा" className="h-10 w-auto object-contain" />
               </span>
               <div>
                 <p className="font-display text-lg font-bold">{site.name}</p>
@@ -44,15 +44,6 @@ export function Footer() {
                 className="flex h-9 w-9 items-center justify-center rounded-full border border-cream/20 transition-colors hover:border-terra hover:bg-terra"
               >
                 <Instagram className="h-4 w-4" />
-              </a>
-              <a
-                href={site.social.facebook}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Facebook"
-                className="flex h-9 w-9 items-center justify-center rounded-full border border-cream/20 transition-colors hover:border-terra hover:bg-terra"
-              >
-                <Facebook className="h-4 w-4" />
               </a>
             </div>
           </div>

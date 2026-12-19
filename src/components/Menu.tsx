@@ -43,8 +43,8 @@ function MenuCard({ item, categoryLabel }: { item: MenuItem; categoryLabel: stri
 }
 
 const featuredItems = menuCategories
-  .filter((cat) => cat.id !== 'special')
-  .flatMap((cat) => cat.items.map((item) => ({ cat, item })));
+  .filter((cat) => cat.id === 'thali')
+  .flatMap((cat) => cat.items.slice(0, 4).map((item) => ({ cat, item })));
 
 export function MenuPreview() {
   const { lang } = useApp();
@@ -64,7 +64,7 @@ export function MenuPreview() {
           </p>
         </div>
 
-        <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3 lg:gap-6">
+        <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4 lg:gap-5">
           {featuredItems.map(({ cat, item }) => (
             <MenuCard key={`${cat.id}-${item.name.en}`} item={item} categoryLabel={bi(cat.label, lang)} />
           ))}
@@ -75,7 +75,7 @@ export function MenuPreview() {
             href="#/menu"
             className="group inline-flex w-full items-center justify-center gap-2 rounded-full bg-terra px-7 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-terra-dark sm:w-auto sm:text-base"
           >
-            {lang === 'mr' ? 'संपूर्ण मेनू पहा' : 'View Full Menu'}
+            {lang === 'mr' ? 'सर्व मेनू पहा' : 'View All Menu'}
             <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
           </a>
           <WhatsAppButton

@@ -26,7 +26,6 @@ function HomePage() {
       <MenuPreview />
       <WhyChoose />
       <GalleryPreview />
-      <Reviews />
       <Contact />
     </>
   );
