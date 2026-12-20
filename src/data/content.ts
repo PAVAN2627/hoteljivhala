@@ -219,7 +219,7 @@ export const menuCategories: MenuCategory[] = [
           en: 'Aromatic basmati chicken dum biryani — Full ₹400 / Half ₹200.',
         },
         price: '₹400 / ₹200',
-        image: '/images/biryani.jpg',
+        image: '/images/chicken-biryani.jpg',
         tag: { mr: 'लोकप्रिय', en: 'Popular' },
       },
       {
@@ -229,7 +229,7 @@ export const menuCategories: MenuCategory[] = [
           en: 'Flavorful gavran mutton dum biryani — Full ₹500 / Half ₹250.',
         },
         price: '₹500 / ₹250',
-        image: '/images/biryani.jpg',
+        image: '/images/mutton-biryani.jpg',
         tag: { mr: 'खास', en: 'Special' },
       },
       {
