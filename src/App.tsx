@@ -7,6 +7,7 @@ import { About } from '@/components/About';
 import { MenuPreview } from '@/components/Menu';
 import { Facilities, WhyChoose } from '@/components/Facilities';
 import { GalleryPreview } from '@/components/Gallery';
+import { FAQ } from '@/components/FAQ';
 import { Reviews } from '@/components/Reviews';
 import { Contact } from '@/components/Contact';
 import { Footer } from '@/components/Footer';
@@ -79,6 +80,7 @@ function HomePage() {
       <MenuPreview />
       <WhyChoose />
       <GalleryPreview />
+      <FAQ />
       <Contact />
     </>
   );
