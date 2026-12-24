@@ -179,7 +179,7 @@ for (const route of routes) {
   html = html.replace('<div id="root"></div>', seoShell);
 
   const outPath = route.slug
-    ? path.join(distDir, route.slug, 'index.html')
+    ? path.join(distDir, `${route.slug}.html`)
     : templatePath;
 
   fs.mkdirSync(path.dirname(outPath), { recursive: true });
