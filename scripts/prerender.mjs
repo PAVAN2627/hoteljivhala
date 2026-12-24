@@ -8,6 +8,7 @@ const template = fs.readFileSync(templatePath, 'utf8');
 const routes = [
   {
     slug: '',
+    crumb: 'Home',
     title: 'Hotel Jivhala | Family Restaurant, Kashil Pali Road Karad',
     description:
       'Authentic chulha Mutton, Chicken, Gavran, Fish & Veg Thali with unlimited bhakri & rice at Hotel Jivhala, Shirgaon Fata, Kashil Pali Road, Karad.',
@@ -26,6 +27,7 @@ const routes = [
   },
   {
     slug: 'menu',
+    crumb: 'Menu & Prices',
     title: 'Menu & Prices | Hotel Jivhala – Veg, Chicken, Mutton, Gavran & Fish Thali',
     description:
       'Full menu and prices at Hotel Jivhala, Kashil Pali Road, Karad – Veg Thali ₹150, Chicken Thali ₹180, Mutton Thali ₹300, Gavran Thali ₹350, Biryani & Fry Plates.',
@@ -49,6 +51,7 @@ const routes = [
   },
   {
     slug: 'about',
+    crumb: 'About Us',
     title: 'About Us | Hotel Jivhala Family Restaurant, Kashil Pali Road Karad',
     description:
       'The story of Hotel Jivhala – authentic wood-fired chulha cooking, hand-pounded gavran spices, and heartfelt family hospitality near Kashil & Pali.',
@@ -60,6 +63,7 @@ const routes = [
   },
   {
     slug: 'facilities',
+    crumb: 'Facilities',
     title: 'Facilities | Hotel Jivhala – Parking, Family Hall, Bonfire & Chulha',
     description:
       'Spacious parking, indoor & open-air family seating, clean washrooms, handwash station, and evening bonfire at Hotel Jivhala, Shirgaon Fata, Karad.',
@@ -77,6 +81,7 @@ const routes = [
   },
   {
     slug: 'gallery',
+    crumb: 'Gallery',
     title: 'Gallery | Hotel Jivhala – Photos of Courtyard, Chulha & Facilities',
     description:
       'Real photos of Hotel Jivhala at Shirgaon Fata, Kashil Pali Road, Karad – exterior, wood-fired chulha bhakri, rassa, dining hall, parking, and bonfire.',
@@ -87,6 +92,7 @@ const routes = [
   },
   {
     slug: 'contact',
+    crumb: 'Contact & Directions',
     title: 'Contact & Directions | Hotel Jivhala – Shirgaon Fata, Kashil Pali Road, Karad',
     description:
       'Visit Hotel Jivhala at Shirgaon Fata, Kashil Pali Road, Taluka Karad, District Satara 415109. Call +91 9850104188 or +91 9145104188.',
@@ -111,6 +117,29 @@ for (const route of routes) {
     /<link rel="canonical" href="[^"]*" \/>/,
     `<link rel="canonical" href="${url}" />`
   );
+  html = html.replace(
+    /<link rel="alternate" hreflang="mr-IN" href="[^"]*" \/>/,
+    `<link rel="alternate" hreflang="mr-IN" href="${url}" />`
+  );
+  html = html.replace(
+    /<link rel="alternate" hreflang="en-IN" href="[^"]*" \/>/,
+    `<link rel="alternate" hreflang="en-IN" href="${url}" />`
+  );
+  html = html.replace(
+    /<link rel="alternate" hreflang="x-default" href="[^"]*" \/>/,
+    `<link rel="alternate" hreflang="x-default" href="${url}" />`
+  );
+  if (route.slug) {
+    const breadcrumbLd = `<script type="application/ld+json">${JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://hoteljivhala.in/' },
+        { '@type': 'ListItem', position: 2, name: route.crumb, item: url },
+      ],
+    })}</script>`;
+    html = html.replace('</head>', `  ${breadcrumbLd}\n  </head>`);
+  }
   html = html.replace(
     /<meta property="og:url" content="[^"]*" \/>/,
     `<meta property="og:url" content="${url}" />`

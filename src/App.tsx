@@ -162,8 +162,13 @@ function Page() {
     const descEl = document.querySelector('meta[name="description"]');
     if (descEl) descEl.setAttribute('content', lang === 'mr' ? meta.descMr : meta.descEn);
 
+    const canonicalUrl = `https://hoteljivhala.in${meta.path}`;
     const canonicalEl = document.querySelector('link[rel="canonical"]');
-    if (canonicalEl) canonicalEl.setAttribute('href', `https://hoteljivhala.in${meta.path}`);
+    if (canonicalEl) canonicalEl.setAttribute('href', canonicalUrl);
+
+    document.querySelectorAll('link[rel="alternate"][hreflang]').forEach((el) => {
+      el.setAttribute('href', canonicalUrl);
+    });
   }, [page, lang]);
 
   const renderPage = () => {
